@@ -2,13 +2,4 @@
 
 
 
-This is my first change - exciting times !
-
-Changes in line 2 
-
-Changes in line 3
-
-
-
-
-
+This is my resolved README change.
